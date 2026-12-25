@@ -1,0 +1,2 @@
+# mythlab-vote
+OFFICIAL VOTING PLATFORM — MYTH LABEL
